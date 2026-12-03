@@ -1,0 +1,11 @@
+{
+  "name": "AI Lawyer",
+  "install": "[ ! -d '/agent/repos/ai-lawyer' ] || cd '/agent/repos/ai-lawyer' || exit $?\n[ ! -d '/agent/repos/ai-lawyer' ] || bash .cursor/install.sh",
+  "start": "[ ! -d '/agent/repos/ai-lawyer' ] || cd '/agent/repos/ai-lawyer' || exit $?\n[ ! -d '/agent/repos/ai-lawyer' ] || bash .cursor/start.sh",
+  "ports": [
+    {
+      "name": "api",
+      "port": 8080
+    }
+  ]
+}
